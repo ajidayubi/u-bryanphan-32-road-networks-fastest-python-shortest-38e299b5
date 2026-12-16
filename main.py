@@ -178,3 +178,9 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+# Dial bound, restated: with every road at most 128 long and at least as
+# many roads as twice the nodes, pending bucket distances stay inside one
+# window of size max_w + 1, so the circular buckets never alias two
+# different distances onto the same list.
