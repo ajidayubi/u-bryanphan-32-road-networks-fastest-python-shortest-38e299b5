@@ -122,6 +122,8 @@ def solve(data):
                     done[u] = 1
                     count += 1
                     total += cur
+                    if count == n:
+                        break
                     for road in adj[u]:
                         v = road & 8191
                         nd = cur + (road >> 13)
